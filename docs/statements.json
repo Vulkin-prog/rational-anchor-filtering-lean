@@ -1,0 +1,82 @@
+[
+  {
+    "env": "theorem",
+    "source": "rabung_gpu_method_v1_publication/paper/GPU_METHOD_EN.tex",
+    "start": 256,
+    "end": 267,
+    "labels": [
+      "thm:cover",
+      "eq:certificate"
+    ],
+    "caption": "Integer coverage certificate",
+    "refs": [],
+    "pdf": "GPU_METHOD_EN.pdf",
+    "page": 4,
+    "number": "Theorem 3.1",
+    "sha256": "b289edc737e57fde3b1dcd5f812689ede0d59b70eb0c0c8c6b433084e8afac5e"
+  },
+  {
+    "env": "lemma",
+    "source": "rabung_gpu_method_v1_publication/paper/GPU_METHOD_EN.tex",
+    "start": 370,
+    "end": 387,
+    "labels": [
+      "lem:schedule",
+      "eq:schedule"
+    ],
+    "caption": "Symmetric anchor schedule",
+    "refs": [],
+    "pdf": "GPU_METHOD_EN.pdf",
+    "page": 6,
+    "number": "Lemma 4.1",
+    "sha256": "3cf970c111a0707d9c65b815703b0d6758d58123333a5fc9356a4276f763b396"
+  },
+  {
+    "env": "lemma",
+    "source": "rabung_gpu_method_v1_publication/paper/GPU_METHOD_EN.tex",
+    "start": 457,
+    "end": 464,
+    "labels": [
+      "lem:cuts"
+    ],
+    "caption": "Bilateral rejection",
+    "refs": [],
+    "pdf": "GPU_METHOD_EN.pdf",
+    "page": 7,
+    "number": "Lemma 4.2",
+    "sha256": "6b68349331abb97c22b14555cf38d70e1c618cb8f5297945c1bb589c80933a7f"
+  },
+  {
+    "env": "theorem",
+    "source": "rabung_gpu_method_v1_publication/paper/GPU_METHOD_EN.tex",
+    "start": 513,
+    "end": 531,
+    "labels": [
+      "thm:global"
+    ],
+    "caption": "Exactness on successful termination",
+    "refs": [
+      "thm:cover",
+      "eq:K"
+    ],
+    "pdf": "GPU_METHOD_EN.pdf",
+    "page": 8,
+    "number": "Theorem 4.3",
+    "sha256": "2238f59d2831b5b9e973ea3ea2b8e30ea5b996be04f08d7d6797c88a5f1df8ba"
+  },
+  {
+    "env": "lemma",
+    "source": "rabung_gpu_method_v1_publication/paper/GPU_METHOD_EN.tex",
+    "start": 1009,
+    "end": 1013,
+    "labels": [
+      "lem:oracle"
+    ],
+    "caption": "Corrected reciprocal quotient",
+    "refs": [],
+    "pdf": "GPU_METHOD_EN.pdf",
+    "page": 16,
+    "number": "Lemma 8.1",
+    "sha256": "70782da8c6e12c576f12f294e2a6942a8e16ba806129026b097aeaf4b35714ec"
+  }
+]

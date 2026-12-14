@@ -13,7 +13,7 @@ Two consequences of the formalization are useful for reading the article.
 
 1. Read the [statement map](docs/coverage.md) alongside [Challenge.lean](Challenge.lean), especially `Snapshots`, `Successful` and `Nearest64`. The latter is a local accuracy hypothesis with a proved witness.
 2. Start the proof in [Cover](RationalAnchors/Cover.lean), [Geometry](RationalAnchors/Geometry.lean), [Success](RationalAnchors/Success.lean) and [Profile](RationalAnchors/Profile.lean). [Example](RationalAnchors/Example.lean) checks the worked example by kernel reduction.
-3. See [the findings](docs/findings.md), [source identifiers](docs/source.json), [axiom inventory](docs/axioms.json), [checksums and local checks](docs/validation.json), [comparison report](docs/comparator-report.json) and [local Verso rendering check](docs/rendering.json).
+3. See [the findings](docs/findings.md), [source identifiers](docs/source.json), [original TeX and PDF concordance](docs/concordance.md), [axiom inventory](docs/axioms.json), [checksums and local checks](docs/validation.json), [comparison report](docs/comparator-report.json) and [local Verso rendering check](docs/rendering.json).
 
 From a new checkout with Elan, Python 3.11 or later and Bubblewrap on Linux, run
 
