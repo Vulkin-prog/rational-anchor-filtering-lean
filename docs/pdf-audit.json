@@ -1,0 +1,160 @@
+{
+  "article": "paper/GPU_METHOD_EN.pdf",
+  "pdf_sha256": "c953a17a2fd1d27c64b43194d695a67559ec7fb00dad33cb99f971b2b3c53483",
+  "tex_sha256": "df55bfb757a163367d41edbcbe53e4da85553600371eaa66635ef20f207b7e9d",
+  "lean_revision": "5724ff96a805e42b047efc98a82de13de63eb10c",
+  "pages": 23,
+  "bookmarks": 31,
+  "internal_page_links": 60,
+  "external_destinations": [
+    "https://arxiv.org/abs/1509.00864",
+    "https://arxiv.org/abs/1603.03301",
+    "https://arxiv.org/abs/2611.22205v1",
+    "https://cseweb.ucsd.edu/classes/fa25/cse206A-a/Lec2-Minkowski.pdf",
+    "https://docs.nvidia.com/cuda/archive/13.3.0/blackwell-tuning-guide/index.html",
+    "https://docs.nvidia.com/cuda/floating-point/index.html",
+    "https://doi.org/10.1007/BF01937490",
+    "https://doi.org/10.1090/S0002-9939-1962-0138582-6",
+    "https://doi.org/10.1090/S0025-5718-1970-0277469-8",
+    "https://doi.org/10.1090/S0025-5718-1985-0777282-X",
+    "https://doi.org/10.1090/mcom/3134",
+    "https://doi.org/10.1145/1089292.1089293",
+    "https://doi.org/10.13154/tosc.v2020.i1.313-330",
+    "https://doi.org/10.2140/obs.2020.4.267",
+    "https://doi.org/10.4153/CMB-1979-012-1",
+    "https://doi.org/10.5075/epfl-thesis-7212",
+    "https://doi.org/10.5281/zenodo.22980965",
+    "https://doi.org/10.5281/zenodo.23337824",
+    "https://doi.org/10.5281/zenodo.23338707",
+    "https://doi.org/10.61091/jcmcc128-19",
+    "https://eprint.iacr.org/2019/1357",
+    "https://eprint.iacr.org/2020/098",
+    "https://github.com/Vulkin-prog/rabung-atlas32/tree/2a11161d32efa50649173d3e77063a2fd763fd21",
+    "https://github.com/Vulkin-prog/vdw-rabung-bounds/tree/704b4125b274bab3df45454adc9c421f8068b8a1",
+    "https://github.com/hmonroe/vdw/blob/267e2b8e09c58af0f7ca9959fedbf9594e87060c/uc2.cpp",
+    "https://shoup.net/ntb/ntb-v2.pdf",
+    "https://www.cecm.sfu.ca/~mmonagan/teaching/TopicsinCA15/GuyDavenWang.pdf",
+    "https://www.cs.umd.edu/~gasarch/TOPICS/res/resRabungJordan.pdf"
+  ],
+  "link_check": "The embedded PDF annotations and internal page targets were inspected. The list records destinations, including links whose remote text was inaccessible.",
+  "warnings": [],
+  "words_outside_page": [],
+  "inline_references": 21,
+  "page_details": [
+    {
+      "page": 1,
+      "words": 507,
+      "link_annotations": 6
+    },
+    {
+      "page": 2,
+      "words": 589,
+      "link_annotations": 13
+    },
+    {
+      "page": 3,
+      "words": 520,
+      "link_annotations": 3
+    },
+    {
+      "page": 4,
+      "words": 505,
+      "link_annotations": 5
+    },
+    {
+      "page": 5,
+      "words": 718,
+      "link_annotations": 4
+    },
+    {
+      "page": 6,
+      "words": 421,
+      "link_annotations": 1
+    },
+    {
+      "page": 7,
+      "words": 662,
+      "link_annotations": 2
+    },
+    {
+      "page": 8,
+      "words": 620,
+      "link_annotations": 2
+    },
+    {
+      "page": 9,
+      "words": 576,
+      "link_annotations": 3
+    },
+    {
+      "page": 10,
+      "words": 503,
+      "link_annotations": 2
+    },
+    {
+      "page": 11,
+      "words": 617,
+      "link_annotations": 1
+    },
+    {
+      "page": 12,
+      "words": 571,
+      "link_annotations": 1
+    },
+    {
+      "page": 13,
+      "words": 519,
+      "link_annotations": 0
+    },
+    {
+      "page": 14,
+      "words": 565,
+      "link_annotations": 3
+    },
+    {
+      "page": 15,
+      "words": 446,
+      "link_annotations": 0
+    },
+    {
+      "page": 16,
+      "words": 503,
+      "link_annotations": 4
+    },
+    {
+      "page": 17,
+      "words": 559,
+      "link_annotations": 5
+    },
+    {
+      "page": 18,
+      "words": 535,
+      "link_annotations": 5
+    },
+    {
+      "page": 19,
+      "words": 447,
+      "link_annotations": 0
+    },
+    {
+      "page": 20,
+      "words": 132,
+      "link_annotations": 2
+    },
+    {
+      "page": 21,
+      "words": 322,
+      "link_annotations": 0
+    },
+    {
+      "page": 22,
+      "words": 461,
+      "link_annotations": 32
+    },
+    {
+      "page": 23,
+      "words": 98,
+      "link_annotations": 5
+    }
+  ]
+}

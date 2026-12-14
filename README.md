@@ -28,3 +28,9 @@ lake comparator --paranoid --json
 Lean and Mathlib are pinned to `v4.37.0-rc2`. Only the eleven advertised placeholders in Challenge use `sorry`. The proved library and Solution have none. The comparison checks the statements and their definition closures, and replays the selected solution with all six bundled verifiers. The separate inventory audits all 140 explicitly named public definitions and theorems, including the eleven exported theorems. Names outside the selection are supporting material. A local pass leaves the registry’s own preflight, rendering and review to Palomar.
 
 The code was produced using OpenAI Codex (GPT-6) at the author’s request. Brice Pouly is the author of the mathematical source and the project owner. The review here is AI-assisted. The code is [Apache-2.0](LICENSE). The text of the article and revisions to it retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). External projects and archives retain their own licences.
+
+## Revised article
+
+[PDF](paper/GPU_METHOD_EN.pdf) · [LaTeX with inline references](paper/GPU_METHOD_EN.tex) · [Bibliography review](docs/bibliography.md) · [Critical review and replay instructions](docs/counter-review.md)
+
+The revised text cites proof commit `5724ff96a805e42b047efc98a82de13de63eb10c`. This article commit changes no Lean file or comparator input. A prospective Palomar submission can point at the repository root with the article included. Neither publication nor registry acceptance is asserted.

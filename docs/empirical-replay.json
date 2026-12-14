@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "operation": "OFFLINE_EDITORIAL_AUDIT",
+  "imported_files_verified": 34,
+  "historical_engine_prefix_identity_verified": true,
+  "tables_checked": [
+    "historical hot medians",
+    "later repeated batch wall times"
+  ],
+  "historical_comparison": [
+    {
+      "cohort": "natural128",
+      "primes": 128,
+      "historical_sum_hot_medians_ms": 2534.1975925,
+      "selected_sum_hot_medians_ms": 105.579262,
+      "factor": 24.00279699340956
+    },
+    {
+      "cohort": "stress8",
+      "primes": 8,
+      "historical_sum_hot_medians_ms": 186.451804,
+      "selected_sum_hot_medians_ms": 17.024341500000002,
+      "factor": 10.952071420794748
+    },
+    {
+      "cohort": "control15",
+      "primes": 15,
+      "historical_sum_hot_medians_ms": 318.364164,
+      "selected_sum_hot_medians_ms": 20.7789275,
+      "factor": 15.321491640990613
+    }
+  ],
+  "later_throughput": [
+    {
+      "lo": 257000003,
+      "hi_exclusive": 257019067,
+      "bits": 32,
+      "primes": 1024,
+      "profiles": 3412,
+      "reference_seconds": 0.3768729815007343,
+      "selected_seconds": 0.14608515534200706,
+      "factor": 2.5798170979003214
+    },
+    {
+      "lo": 1337000003,
+      "hi_exclusive": 1337021633,
+      "bits": 32,
+      "primes": 1024,
+      "profiles": 3426,
+      "reference_seconds": 0.7147763748313688,
+      "selected_seconds": 0.4461023430194473,
+      "factor": 1.60226994100367
+    },
+    {
+      "lo": 2971000001,
+      "hi_exclusive": 2971023053,
+      "bits": 32,
+      "primes": 1024,
+      "profiles": 3377,
+      "reference_seconds": 1.1105812865134794,
+      "selected_seconds": 0.8446895551411823,
+      "factor": 1.314780418147654
+    },
+    {
+      "lo": 4237000001,
+      "hi_exclusive": 4237023083,
+      "bits": 32,
+      "primes": 1024,
+      "profiles": 3405,
+      "reference_seconds": 1.3659543865069281,
+      "selected_seconds": 1.111832476167668,
+      "factor": 1.2285613307637704
+    },
+    {
+      "lo": 6023000001,
+      "hi_exclusive": 6023023361,
+      "bits": 33,
+      "primes": 1024,
+      "profiles": 3448,
+      "reference_seconds": 1.6345479425023466,
+      "selected_seconds": 1.1628199683133669,
+      "factor": 1.4056758458260792
+    },
+    {
+      "lo": 8041000003,
+      "hi_exclusive": 8041022923,
+      "bits": 33,
+      "primes": 1024,
+      "profiles": 3444,
+      "reference_seconds": 1.9084463595111931,
+      "selected_seconds": 1.4750300535088172,
+      "factor": 1.2938355764151115
+    }
+  ],
+  "final_engine_primes": 6144,
+  "final_engine_profiles": 20512,
+  "per_r": {
+    "2": 6144,
+    "3": 3076,
+    "4": 3094,
+    "5": 1519,
+    "6": 3076,
+    "7": 1044,
+    "8": 1529,
+    "9": 1030
+  },
+  "limitations": [
+    "No CUDA compilation or execution.",
+    "No proof of completeness from witness or hash checks alone.",
+    "Historical per-prime medians are retained; individual hot samples are external.",
+    "Freeze flags are audited as archived declarations, not an independent chronology proof."
+  ]
+}
