@@ -1,0 +1,1126 @@
+{
+  "RationalAnchors.Aligned": {
+    "axioms": [],
+    "file": "RationalAnchors/Geometry.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.AllPlacements": {
+    "axioms": [],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Best": {
+    "axioms": [],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Best.canonical": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Complete": {
+    "axioms": [],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Complete.contains": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Cut": {
+    "axioms": [],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Eligible": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RationalAnchors/Geometry.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Feasible": {
+    "axioms": [],
+    "file": "RationalAnchors/Success.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Honest": {
+    "axioms": [],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Mirror": {
+    "axioms": [],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Nearest64": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Rounding.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Nearest64.error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Rounding.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Nearest64.exact_operand": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Rounding.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.PrefixCheck": {
+    "axioms": [],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.PrefixCheck.longest": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.PrefixCheck.unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Reduction": {
+    "axioms": [],
+    "file": "RationalAnchors/Success.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Results.balanced_safe": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Results.bilateral_rejection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Results.corrected_reciprocal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Results.exact_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Results.exact_success": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Results.filters_differ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Results.inclusive_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Results.integer_coverage": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Results.literal_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Results.radius_101": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Results.symmetric_schedule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Run": {
+    "axioms": [],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Run.canonical": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Run.project": {
+    "axioms": [],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Run.reflect": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Run.restrict": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.Screen4": {
+    "axioms": [],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Selected": {
+    "axioms": [],
+    "file": "RationalAnchors/Schedule.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Sizes": {
+    "axioms": [],
+    "file": "RationalAnchors/Geometry.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Snapshots": {
+    "axioms": [],
+    "file": "RationalAnchors/Success.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.Successful": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RationalAnchors/Success.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.area_radius_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Parameters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.balanced_safe": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.bilateral_rejection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.canon": {
+    "axioms": [],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.canon_partner": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.cast_inj": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Characters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.certificate_words": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.character_equiv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Characters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.coarse_only": {
+    "axioms": [],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.code6": {
+    "axioms": [],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.code6_spec": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.code6_surjective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.common_image": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Profile.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.completion_exists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Success.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.correct": {
+    "axioms": [],
+    "file": "RationalAnchors/Oracle.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.correct_eq_mod": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Oracle.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.corrected_reciprocal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Oracle.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.count_of_area": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Cover.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.decode_rank": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.discrete_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Cover.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.discrete_radius_iff": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RationalAnchors/Parameters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.epoch_invariant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.estimate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Rounding.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.estimate_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Rounding.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.every_maximum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Success.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.exact_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Profile.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.exact_success": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Success.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.example_execution": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Bridge.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.exists_best": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.exists_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.fibre_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Bridge.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.filters_differ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.fine_inside_coarse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.flip": {
+    "axioms": [],
+    "file": "RationalAnchors/Schedule.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.flip_coordinates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Schedule.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.flip_gcd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Schedule.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.flip_involutive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Schedule.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.fold_selected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Schedule.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.folded": {
+    "axioms": [],
+    "file": "RationalAnchors/Schedule.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.hit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Schedule.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.inclusive_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Parameters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.integer_coverage": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Cover.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.inverseStep": {
+    "axioms": [],
+    "file": "RationalAnchors/Montgomery.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.inverse_64": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Montgomery.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.kernel_powers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Bridge.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.length_fits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Characters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.literal_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Example.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.lowDifference": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RationalAnchors/Oracle.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.low_and_correct": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Oracle.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.lower_branch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Parameters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.montFactor": {
+    "axioms": [],
+    "file": "RationalAnchors/Montgomery.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.montHigh": {
+    "axioms": [],
+    "file": "RationalAnchors/Montgomery.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.montReduce": {
+    "axioms": [],
+    "file": "RationalAnchors/Montgomery.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.mont_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Montgomery.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.montgomery": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Montgomery.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.numerator_ne_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Cover.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.offsets": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.oracle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Oracle.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.orders_fit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Profile.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.packed": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.packed_fits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.packed_lt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.partner": {
+    "axioms": [],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.phase": {
+    "axioms": [],
+    "file": "RationalAnchors/Schedule.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.placement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.placement_prevents_cut": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.placement_survives": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.powerLabel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Characters.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.power_mirror": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Characters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.power_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Characters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.power_run_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Characters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.proposal": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.proposal_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.proposal_fallback": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.radius_101": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Parameters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.rank": {
+    "axioms": [],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.rank_surjective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.rectangle_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Bridge.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.reference_execution": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Example.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.refine_mod": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.reflection_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Characters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.relabel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Characters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.residue_branches": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Schedule.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.root_exists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Characters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.root_table": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Characters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.root_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Characters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.rounding_exists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Bridge.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.scheduled_anchor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Geometry.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.selected_flip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Schedule.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.signed64": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RationalAnchors/Oracle.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.signed64_low": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Oracle.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.signed_lookup": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Characters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.small_remainder": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Oracle.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.split_masks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Filters.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.symmetric_schedule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Example.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.threshold": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RationalAnchors/Runs.lean",
+    "kind": "def"
+  },
+  "RationalAnchors.threshold_fits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.unique_hit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Schedule.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.volume_proxy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Bridge.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.wheel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Bridge.lean",
+    "kind": "theorem"
+  },
+  "RationalAnchors.witness_fits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RationalAnchors/Words.lean",
+    "kind": "theorem"
+  }
+}

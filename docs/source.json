@@ -1,0 +1,25 @@
+{
+  "id": 23338707,
+  "title": "Certified rational-anchor filtering for exact GPU scans of power-residue runs",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.23338707",
+  "conceptdoi": "10.5281/zenodo.23338705",
+  "publication_date": "2026-10-13",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "rabung_gpu_method_v1_publication.zip",
+      "url": "https://zenodo.org/api/records/23338707/files/rabung_gpu_method_v1_publication.zip/content",
+      "size": 1059305,
+      "checksum": "md5:97419a0a8c292fca2dca148b97ced228",
+      "sha256": "38ecb520ff736995631cb457c92ec9bf8fc8bbec724a7c516d06ef2ddb4c87fb"
+    },
+    {
+      "filename": "GPU_METHOD_EN.pdf",
+      "url": "https://zenodo.org/api/records/23338707/files/GPU_METHOD_EN.pdf/content",
+      "size": 477809,
+      "checksum": "md5:32d14e0d42083fa42ac95842647f9564",
+      "sha256": "63d00e66f61df2ac8ab8d00c583ce9b18d5f5bb62634ac56db408b9db1eaa963"
+    }
+  ]
+}

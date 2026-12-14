@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "RationalAnchors.Results.integer_coverage",
+    "RationalAnchors.Results.inclusive_cover",
+    "RationalAnchors.Results.radius_101",
+    "RationalAnchors.Results.symmetric_schedule",
+    "RationalAnchors.Results.bilateral_rejection",
+    "RationalAnchors.Results.balanced_safe",
+    "RationalAnchors.Results.filters_differ",
+    "RationalAnchors.Results.exact_success",
+    "RationalAnchors.Results.exact_profile",
+    "RationalAnchors.Results.corrected_reciprocal",
+    "RationalAnchors.Results.literal_profile"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

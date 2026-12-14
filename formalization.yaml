@@ -1,0 +1,75 @@
+version: v0.4
+project:
+  name: Rational anchors for exact scans of power-residue runs
+  description: A finite collision argument covers every ordinary interval by a primitive rational row.
+    It proves the area criterion with strict denominator bound and gives an inclusive integer criterion
+    with sharp radius 25 for length five at prime 101 and denominator cap four. Reflection-compatible
+    periodic selection, two-sided mismatch bounds and conservative screening imply exact maximum length,
+    least start, prefix and boundary threshold on successful termination. Geometry and screening may
+    use different thresholds. The balanced cut and all-placements filters differ on an explicit instance.
+    A separate proof verifies the corrected reciprocal multiplication for moduli below 2^33, including
+    wrapped low products, subject to a local nearest-rounding specification. The four outputs at prime
+    101 are checked in the kernel. Execution hypotheses remain explicit. Timing data, hardware and compiled
+    CUDA code are outside the proof.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  - math.CO
+sources:
+- title: Certified rational-anchor filtering for exact GPU scans of power-residue runs
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.23338707
+  type: paper
+  relationship: formalizes
+  location: Theorem 3.1, Lemmas 4.1 and 4.2, Theorem 4.3, Lemma 8.1 and the example in Section 3. See
+    docs/coverage.md for the clause map.
+  note: The paper supplies the mathematical specifications. The finite proof and extended integer criterion
+    are additions. The proposed comparison is limited to the eleven statements listed in comparator.json.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Preserve signed numerators, strict inequalities, both orientations, all ties, per-profile
+      screening thresholds and the two binary64 multiplications. Check new consequences against the worked
+      example.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: The proof was checked locally and reviewed against the source paper and the public evidence
+    archive. The review was performed by an AI agent. No independent human review, Palomar decision or
+    GPU verification is asserted.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences: A discrete pigeonhole argument replaces the geometric existence proof and strengthens
+    its conclusion. Endpoints are half-open in the ordinary sequence. Characters are represented through
+    equality of power labels. The success theorem accepts any reflection-compatible colouring with the
+    stated generation, conservative filtering, exact completion and reduction hypotheses. Correctly rounded
+    operations need only beat a finite grid of representable values. This model does not certify compiler
+    or device semantics. The review separates the measured balanced cut from an alternative all-placements
+    screen.

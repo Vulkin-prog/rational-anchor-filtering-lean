@@ -1,0 +1,51 @@
+{
+  "lean": "v4.37.0-rc2",
+  "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "local_comparator": "lake comparator --paranoid --json",
+  "palomar_submission_scripts": "https://github.com/PalomarRegistry/PalomarSubmission/tree/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/scripts",
+  "local_only": [
+    "load_formalization_metadata",
+    "load_comparator_config",
+    "manifest_packages",
+    "inspect_lean_sources"
+  ],
+  "method": "Fresh project build with cached pinned dependencies. Bubblewrap additionally masks /run with tmpfs before /run/user. No Palomar server or page-rendering claim.",
+  "source_checks": {
+    "schema_version": 1,
+    "module_required": true,
+    "maximum_lines": 10000,
+    "files_checked": 18
+  },
+  "packages_parsed": 9,
+  "statements": 11,
+  "public_declarations_audited": 140,
+  "counts": {
+    "def": 38,
+    "theorem": 102
+  },
+  "sha256": {
+    "Challenge.lean": "c49f880a8c2dc5e57628455537d3eb7e17c684c2a86f1abe5d95c4a8a4b4a362",
+    "RationalAnchors/Bridge.lean": "f498c8591b42485eef633681506c2f282409a51b814c227f5995a86dc49fe143",
+    "RationalAnchors/Characters.lean": "1ed7be61dc01cd3ea42d5dd550544ebae0e78bfc42366f155d255538c5f385cb",
+    "RationalAnchors/Cover.lean": "688b42cb6b6754ee0f45ceb04525a72abb2dfc05bdc745ca57e2f472ff26f5dc",
+    "RationalAnchors/Example.lean": "dbf69e210a813dab91ceca80def4b2f9cc3aca6020ce1c07bb1dbdea04c9a676",
+    "RationalAnchors/Filters.lean": "347e7fb715aa4e044e3be851b43c4373879ae72304bad43e372e54eab5a19f78",
+    "RationalAnchors/Geometry.lean": "7fb6dfb87cd99213f57addfeed99eac0e712dae24955b2513a52a2af5cc8221a",
+    "RationalAnchors/Montgomery.lean": "e6783b29355a3d3bdd3852256fd5a3fde042b2ae7ae11bfbb1165ef7c9b047c8",
+    "RationalAnchors/Oracle.lean": "c6389a0a2fa2bd1bd384e2094290bfcf7929a9d2dd2a0e187d62521bb966753d",
+    "RationalAnchors/Parameters.lean": "8e504478fb11c49ce6ca4e3987291899b0e9f2f50060f656e28351ba6c782acc",
+    "RationalAnchors/Profile.lean": "2e90af0f5a491668a50096e587871eacd0768a51dde56e8cf6c4671146f6868d",
+    "RationalAnchors/Rounding.lean": "0a99e7219914bcb3a73fbf862cb7408e74f525e01f607c65c3d869bcdddbd592",
+    "RationalAnchors/Runs.lean": "a15f03f06da2850231a73c31613f973050d64666f6fd9a573481668b44a32de0",
+    "RationalAnchors/Schedule.lean": "30e2a2e1dcc4563c543eedaf7fddf46ec6e20f8a2db03b4d247ebd221773f214",
+    "RationalAnchors/Success.lean": "9b1a56f804681f9b1cf4d7fd6f80e30df92a5f0a2e65c9e6597de1e9cb7affef",
+    "RationalAnchors/Words.lean": "7c5eea781359104f228fbbe8c465942984f3dc242068a976ccf2eb9b2da5ade4",
+    "RationalAnchors.lean": "e166ac2f104621ffcc35185299c40d4739b5c399dc20055824f08ab12c1bb95e",
+    "Solution.lean": "5d298dad4e1ec69f5b9099ea857f3518c4613007de79f71c3826f1def8bf4ccf",
+    "comparator.json": "b3bf19ccb5359de81cf11861e61d181ca064443bd56f33dfa5ec71cf5e112b27",
+    "formalization.yaml": "486ba742ec0b55b2d290169904ce3ede3aa119e71d6d9e9e043aad5d750f079f",
+    "lake-manifest.json": "f894748f86c83d6c847406c72877a935baf58abddcbfc9ea3e7d9c35e9f0be07",
+    "lakefile.toml": "e4a54ee786003e0d64450fdc057bf1f83827a2811743175081c31b1e91e06d1f",
+    "lean-toolchain": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24"
+  }
+}
