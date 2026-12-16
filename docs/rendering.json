@@ -1,9 +1,44 @@
 {
-  "tool": "https://github.com/PalomarRegistry/verso/tree/822fb5789080d95bd20302e90cea438d1c2af396",
+  "tool": "https://github.com/PalomarRegistry/verso/tree/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df",
   "statement_sha256": "c49f880a8c2dc5e57628455537d3eb7e17c684c2a86f1abe5d95c4a8a4b4a362",
-  "scope": "Local literate and HTML build using Palomar’s merged manifest and trusted Lakefile. Checks presence of all selected theorem names and raw file sizes. The server rendering, sanitization and notation audit remain independent.",
+  "scope": "Local check of the Challenge with the merged Verso toolchain, Palomar’s core notation audit, metadata reader and bundle sanitizer. Independent of any registry run.",
   "statements_found": 11,
-  "file_count": 134,
-  "largest_bytes": 566356,
-  "maximum_per_file": 8388608
+  "checks_commit": "371b10270cd842146ac1d535cfa756092da526ff",
+  "statement_names": [
+    "RationalAnchors.Results.integer_coverage",
+    "RationalAnchors.Results.inclusive_cover",
+    "RationalAnchors.Results.radius_101",
+    "RationalAnchors.Results.symmetric_schedule",
+    "RationalAnchors.Results.bilateral_rejection",
+    "RationalAnchors.Results.balanced_safe",
+    "RationalAnchors.Results.filters_differ",
+    "RationalAnchors.Results.exact_success",
+    "RationalAnchors.Results.exact_profile",
+    "RationalAnchors.Results.corrected_reciprocal",
+    "RationalAnchors.Results.literal_profile"
+  ],
+  "core_notation_bytes": [
+    676,
+    797,
+    750,
+    794,
+    540,
+    387,
+    184,
+    1178,
+    1585,
+    724,
+    522
+  ],
+  "formalization_sha256": "d2eaabed1a28993ba0cd422e363a3ebe7ae653d800d6acb3d95de77f1abe7022",
+  "raw": {
+    "file_count": 134,
+    "total_bytes": 2433776,
+    "largest_bytes": 606165
+  },
+  "sanitized": {
+    "file_count": 76,
+    "total_bytes": 1822716,
+    "largest_bytes": 582952
+  }
 }

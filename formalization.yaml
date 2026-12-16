@@ -44,7 +44,7 @@ automation:
     framework: Codex
     models:
     - OpenAI GPT-6
-    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+    tool_setup: Lean v4.37.0 with Mathlib at b19a33db3379b26e9dd8e640ee93c4f0548fca0a. Source comparison,
       proof construction and local replay.
     prompting_notes: Preserve signed numerators, strict inequalities, both orientations, all ties, per-profile
       screening thresholds and the two binary64 multiplications. Check new consequences against the worked
